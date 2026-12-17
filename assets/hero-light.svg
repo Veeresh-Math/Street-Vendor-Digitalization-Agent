@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Street Vendor Digitalization Agent - multilingual AI agent for India's street vendors">
+<style>
+.sans{font-family:Inter,'SF Pro Display','Segoe UI',system-ui,sans-serif}
+.mono{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes shine{0%{transform:translateX(-240px) skewX(-16deg);opacity:0}15%{opacity:.5}45%,100%{transform:translateX(1400px) skewX(-16deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.floaty{animation:floaty 7s ease-in-out infinite}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+.shine{animation:shine 7.5s ease-in-out infinite}
+.r1{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
+.r2{animation:rise .8s .12s cubic-bezier(.22,1,.36,1) both}
+.r3{animation:rise .8s .24s cubic-bezier(.22,1,.36,1) both}
+.r4{animation:rise .8s .36s cubic-bezier(.22,1,.36,1) both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f9fc"/><stop offset=".55" stop-color="#eef2f9"/><stop offset="1" stop-color="#f7f9fc"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c25600"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+<radialGradient id="gA"><stop offset="0" stop-color="#c25600" stop-opacity=".20"/><stop offset="1" stop-color="#c25600" stop-opacity="0"/></radialGradient>
+<radialGradient id="gB"><stop offset="0" stop-color="#b45309" stop-opacity=".14"/><stop offset="1" stop-color="#b45309" stop-opacity="0"/></radialGradient>
+<radialGradient id="gC"><stop offset="0" stop-color="#c25600" stop-opacity=".14"/><stop offset="1" stop-color="#c25600" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#0b1220" stroke-opacity=".05"/></pattern>
+<clipPath id="frame"><rect width="1200" height="400" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+  <ellipse cx="1000" cy="60" rx="340" ry="230" fill="url(#gA)"/>
+  <ellipse cx="740" cy="400" rx="300" ry="210" fill="url(#gB)"/>
+  <ellipse cx="80" cy="380" rx="260" ry="180" fill="url(#gC)"/>
+  <rect width="1200" height="6" fill="url(#acc)"/>
+  <rect x="-240" y="0" width="130" height="400" fill="#0b1220" opacity=".07" class="shine"/>
+
+  <g class="r1">
+    <circle cx="68" cy="86" r="4" fill="#c25600" class="pulse"/>
+    <text x="82" y="90" class="mono" font-size="12" font-weight="700" letter-spacing="3" fill="#c25600">AICTE | IBM SKILLSBUILD - PROBLEM STATEMENT 29</text>
+  </g>
+  <g class="r2">
+    <text x="64" y="164" class="sans" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#141a24">Street Vendor Agent</text>
+    <text x="66" y="200" class="sans" font-size="23" font-weight="650" letter-spacing="-.3" fill="#c25600">Multilingual Digitalization Agent</text>
+  </g>
+  <g class="r3">
+    <text x="66" y="238" class="sans" font-size="15" fill="#5b6675">Turning five crore street vendors into digitally visible businesses</text>
+    <text x="66" y="260" class="sans" font-size="15" fill="#5b6675">through nothing more than natural conversation.</text>
+  </g>
+  <g class="r4">
+  <g>
+    <rect x="64" y="292" width="92" height="54" rx="14" fill="#ffffff" fill-opacity=".9" stroke="#0b1220" stroke-opacity=".14"/>
+    <text x="80" y="316" class="sans" font-size="17" font-weight="800" fill="#141a24">8</text>
+    <text x="80" y="334" class="mono" font-size="8.5" letter-spacing="1.2" fill="#5b6675">LANGUAGES</text>
+  </g>
+  <g>
+    <rect x="168" y="292" width="94" height="54" rx="14" fill="#ffffff" fill-opacity=".9" stroke="#0b1220" stroke-opacity=".14"/>
+    <text x="184" y="316" class="sans" font-size="17" font-weight="800" fill="#141a24">27</text>
+    <text x="184" y="334" class="mono" font-size="8.5" letter-spacing="1.2" fill="#5b6675">API ROUTES</text>
+  </g>
+  <g>
+    <rect x="274" y="292" width="92" height="54" rx="14" fill="#ffffff" fill-opacity=".9" stroke="#0b1220" stroke-opacity=".14"/>
+    <text x="290" y="316" class="sans" font-size="17" font-weight="800" fill="#141a24">24</text>
+    <text x="290" y="334" class="mono" font-size="8.5" letter-spacing="1.2" fill="#5b6675">KB DOCS</text>
+  </g>
+  <g>
+    <rect x="378" y="292" width="92" height="54" rx="14" fill="#ffffff" fill-opacity=".9" stroke="#0b1220" stroke-opacity=".14"/>
+    <text x="394" y="316" class="sans" font-size="17" font-weight="800" fill="#141a24">62</text>
+    <text x="394" y="334" class="mono" font-size="8.5" letter-spacing="1.2" fill="#5b6675">TESTS</text>
+  </g>
+
+  </g>
+
+  <g class="floaty">
+<g transform="translate(744,60)">
+  <rect width="392" height="276" rx="20" fill="#eef2f9" fill-opacity=".92" stroke="#0b1220" stroke-opacity=".14"/>
+  <circle cx="22" cy="22" r="4" fill="#c25600"/><circle cx="38" cy="22" r="4" fill="#0b1220" fill-opacity=".22"/><circle cx="54" cy="22" r="4" fill="#0b1220" fill-opacity=".22"/>  <text x="70" y="26" class="mono" font-size="10" font-weight="700" letter-spacing="1.5" fill="#c25600">VENDOR AGENT - 8 LANGUAGES</text>
+  <rect x="16" y="44" width="220" height="46" rx="14" fill="#f2f5fa" stroke="#0b1220" stroke-opacity=".14"/>
+  <text x="30" y="64" class="sans" font-size="11.5" fill="#141a24">UPI QR à¤•à¥ˆà¤¸à¥‡ à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‚à¤?</text>
+  <text x="30" y="80" class="mono" font-size="8.5" fill="#5b6675">hindi - voice input</text>
+  <rect x="150" y="100" width="226" height="46" rx="14" fill="#c25600" fill-opacity=".16" stroke="#c25600" stroke-opacity=".55"/>
+  <text x="164" y="120" class="sans" font-size="11.5" font-weight="650" fill="#141a24">QR ready - print &amp; stick âœ“</text>
+  <text x="164" y="136" class="mono" font-size="8.5" fill="#5b6675">step-by-step - your language</text>
+  <rect x="16" y="158" width="104" height="98" rx="12" fill="#f2f5fa" stroke="#0b1220" stroke-opacity=".14"/>
+  <g fill="#141a24" fill-opacity=".85"><rect x="30" y="172" width="18" height="18" rx="2"/><rect x="56" y="172" width="10" height="10"/><rect x="72" y="172" width="18" height="18" rx="2"/><rect x="30" y="198" width="10" height="10"/><rect x="50" y="198" width="14" height="14" rx="2"/><rect x="72" y="198" width="8" height="8"/><rect x="30" y="220" width="18" height="18" rx="2"/><rect x="56" y="220" width="18" height="10"/><rect x="80" y="220" width="10" height="18" rx="2"/></g>
+  <text x="68" y="250" text-anchor="middle" class="mono" font-size="7.5" letter-spacing="1" fill="#5b6675">BUSINESS CARD</text>
+  <g><circle cx="230" cy="186" r="16" fill="#c25600" fill-opacity=".18" stroke="#c25600" stroke-opacity=".6"/><path d="M230 178c-4 0-7 3-7 7 0 5 7 12 7 12s7-7 7-12c0-4-3-7-7-7z" fill="#c25600"/><circle cx="230" cy="185" r="2.4" fill="#eef2f9"/></g>
+  <g opacity=".55"><circle cx="292" cy="208" r="11" fill="#b45309" fill-opacity=".16" stroke="#b45309" stroke-opacity=".5"/><path d="M292 202c-3 0-5 2-5 5 0 4 5 9 5 9s5-5 5-9c0-3-2-5-5-5z" fill="#b45309"/></g>
+  <g opacity=".35"><circle cx="338" cy="182" r="8" fill="#c25600" fill-opacity=".16" stroke="#c25600" stroke-opacity=".5"/></g>
+  <rect x="196" y="238" width="180" height="30" rx="15" fill="#c25600" fill-opacity=".16" stroke="#c25600" stroke-opacity=".55"/>
+  <text x="286" y="257" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#c25600">PM SVANIDHI: ELIGIBLE</text></g>
+  </g>
+
+  <g class="r3">
+    <text x="64" y="374" class="mono" font-size="10" letter-spacing="1.6" fill="#5b6675">VEERESH MATH - GITHUB.COM/VEERESH-MATH</text>
+    <circle cx="1010" cy="370" r="4" fill="#c25600" class="pulse"/>
+    <text x="1024" y="374" class="mono" font-size="10" letter-spacing="1.6" fill="#c25600">SHIPPED - 2026</text>
+  </g>
+</g>
+</svg>

@@ -1,368 +1,317 @@
+<!--
+  STREET VENDOR DIGITALIZATION AGENT — AURORA GLASS PROJECT README
+  ─────────────────────────────────────────────────────────────────
+  Dark:  #0b1220 panel · #f5f7ff text · orange #ff9f0a · amber #ffd60a
+  Light: #f7f9fc page · #141a24 text · orange #c25600
+  Rhythm: hero → badges → live links → problem → features → architecture →
+          caching → knowledge → API → stack → quickstart → tests →
+          security → impact → project map.
+-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Street Vendor Digitalization Agent — multilingual AI agent that turns India's street vendors into digitally visible businesses" src="./assets/hero.svg" width="100%">
+</picture>
+
+<br/>
+
 <div align="center">
 
-# 🇮🇳 Street Vendor Digitalization Agent
-
-### **Empowering 5 Crore Street Vendors with AI**
-
-**AICTE-IBM SkillsBuild Internship 2026 — Problem Statement No. 29**
-*In association with Edunet Foundation*
-
-**An AI-powered multilingual agent that transforms India's street vendors into digitally visible businesses through intelligent consultation, government scheme navigation, and digital tool generation.**
-
----
-
-[![Frontend](https://img.shields.io/badge/Frontend-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://streetvendordigitalizationagent.netlify.app)
-[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://street-vendor-digitalization-agent-isog.onrender.com)
-[![AI](https://img.shields.io/badge/AI-IBM%20watsonx.ai-054ADA?style=for-the-badge&logo=ibm&logoColor=white)](https://cloud.ibm.com)
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
-
----
-
-## 🚀 [Launch Application](https://streetvendordigitalizationagent.netlify.app/agent) | 📊 [View Dashboard](https://streetvendordigitalizationagent.netlify.app/dashboard)
+[![Live App](https://img.shields.io/badge/Live%20App-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://streetvendordigitalizationagent.netlify.app/agent)
+[![API](https://img.shields.io/badge/API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://street-vendor-digitalization-agent-isog.onrender.com/api/health)
+[![IBM watsonx.ai](https://img.shields.io/badge/AI-IBM%20watsonx.ai-054ADA?style=for-the-badge&logo=ibm&logoColor=white)](https://cloud.ibm.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-HNSW%20cosine-FF6F00?style=for-the-badge)](https://www.trychroma.com/)
+[![PWA](https://img.shields.io/badge/PWA-offline%20ready-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](https://streetvendordigitalizationagent.netlify.app)
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](Dockerfile)
 
 </div>
 
----
+<br/>
 
-## 📋 Table of Contents
+> **AICTE-IBM SkillsBuild Internship 2026 — Problem Statement No. 29** · In association with Edunet Foundation
+>
+> An AI-powered multilingual agent that transforms India's street vendors into digitally visible businesses through intelligent consultation, government scheme navigation, and digital tool generation.
 
-- [What It Does](#-what-it-does)
-- [Core Features](#-core-features)
-- [Architecture](#-architecture)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [API Endpoints](#-api-endpoints)
-- [Knowledge Base](#-knowledge-base)
-- [Languages Supported](#-languages-supported)
-- [Quick Start](#-quick-start)
-- [Security](#-security)
-- [Token Economics](#-token-economics)
-- [Impact](#-impact)
+<div align="center">
 
----
+### [🚀 Launch the Agent](https://streetvendordigitalizationagent.netlify.app/agent) · [📊 Open the Dashboard](https://streetvendordigitalizationagent.netlify.app/dashboard)
 
-## 🎯 **What It Does**
+</div>
 
-India's **5 crore street vendors** are excluded from the digital economy due to:
-- 🗣️ **Language barriers** — Limited English proficiency
-- 📚 **Fragmented information** — Scattered across multiple sources
-- 🏛️ **Complex government processes** — Difficult scheme navigation
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
-**Our solution:** A single integrated platform addressing all digitalization needs through natural conversation in **8 Indian languages**.
+## `$ the-problem`
 
----
+India's **5 crore street vendors** are excluded from the digital economy by three compounding barriers:
 
-## ✨ **Core Features**
+| Barrier | What it looks like on the ground |
+|---|---|
+| 🗣️ **Language** | Limited English proficiency blocks every English-only portal and guide |
+| 📚 **Fragmented information** | UPI, listings, schemes, and pricing tips scattered across dozens of sources |
+| 🏛️ **Bureaucratic complexity** | PM SVANidhi, FSSAI, Udyam, e-Shram — each with its own forms and rules |
+
+**The solution:** a single integrated platform that handles every digitalization need through **natural conversation in 8 Indian languages** — no typing required, no English required.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
+
+## `$ core-features`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI-Powered Multilingual Consultation
-Ask anything about going digital — UPI setup, government schemes, Google listing, SEO tips — and receive personalized answers in your language.
+### 🤖 AI Multilingual Consultation
+Ask anything about going digital — UPI setup, government schemes, Google listing, SEO tips — and get personalised answers in your language.
 
-**Powered by:** IBM Llama 3.3 70B Instruct with RAG pipeline
+**Powered by:** Llama 3.3 70B Instruct + RAG over a curated knowledge base.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📦 Digital Kit Generator
-Get a complete digital transformation package: vendor profile, UPI guide, government schemes, SEO tips, and a styled QR business card ready for printing.
+A complete transformation package: vendor profile, UPI guide, matching schemes, SEO tips, and a print-ready QR business card with your UPI payment link.
 
 </td>
 </tr>
 <tr>
-<td>
+<td valign="top">
 
 ### 🗺️ Interactive Vendor Map
-Leaflet.js-powered map showing registered vendors across 6 Indian cities with geolocation, city filtering, and business type filtering.
+Leaflet.js map of registered vendors across 6 Indian cities with geolocation, city filtering, and business-type filtering.
 
 </td>
-<td>
+<td valign="top">
 
 ### ✅ PM SVANidhi Eligibility Checker
-Quick eligibility assessment for government working capital loans based on CoV, LoR, and vendor status.
+Instant eligibility assessment for government working-capital loans based on Certificate of Vending, Letter of Recommendation, and vendor status.
 
 </td>
 </tr>
 <tr>
-<td>
+<td valign="top">
 
 ### 📈 Demand Forecasting
-7-day demand prediction across product categories with trend analysis and seasonal adjustments.
+7-day demand predictions across product categories with trend analysis and seasonal adjustments.
 
 </td>
-<td>
+<td valign="top">
 
 ### 📊 Analytics Dashboard
-Real-time charts: city-wise distribution, business type breakdown, UPI adoption rates.
+Real-time charts: city-wise distribution, business-type breakdown, UPI adoption rates.
 
 </td>
 </tr>
 <tr>
-<td>
+<td valign="top">
 
 ### 🎤 Voice Input
-Speak your query in any supported language using Web Speech API — no typing required.
+Speak your query in any supported language via the Web Speech API — designed for low-literacy users.
 
 </td>
-<td>
+<td valign="top">
 
-### 🔒 Enterprise Security
-Rate limiting, XSS protection, input sanitization, CORS configuration, security headers.
+### 🔒 Production-grade Security
+Rate limiting, XSS protection, input sanitisation, CORS configuration, security headers.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 🏗️ **Architecture**
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
+## `$ architecture`
+
+```mermaid
+flowchart LR
+    subgraph FE["Frontend — Netlify CDN"]
+        PWA["PWA · HTML5 + CSS3 + ES6<br/>Leaflet map · Chart.js · Web Speech"]
+    end
+
+    subgraph BE["Backend — Render · Docker"]
+        API["FastAPI · 27 routes<br/>Pydantic validation"]
+        RAG["RAG pipeline<br/>ChromaDB HNSW · multilingual-e5-large"]
+        CACHE["3-tier cache<br/>demo responses · TTL LRU"]
+        TOOLS["Tools<br/>QR · forecast · scheme check · geocode"]
+    end
+
+    subgraph AI["IBM watsonx.ai — Sydney"]
+        LLM["Llama 3.3 70B Instruct"]
+        EMB["multilingual-e5-large embeddings"]
+    end
+
+    PWA -->|"HTTPS / JSON"| API
+    API --> CACHE
+    CACHE -->|"miss"| RAG
+    RAG --> EMB
+    RAG --> LLM
+    API --> TOOLS
 ```
-┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│    Frontend      │────▶│    Backend      │────▶│    IBM AI       │
-│    (Netlify)     │     │    (Render)     │     │    (watsonx)    │
-│                  │     │                  │     │                  │
-│  🎨 HTML5/CSS3   │     │  ⚡ FastAPI      │     │  🧠 Llama 3.3   │
-│  🗺️ Leaflet.js   │     │  💾 ChromaDB     │     │  📐 e5-large    │
-│  📊 Chart.js     │     │  🐍 Python 3.11  │     │  🌏 Sydney      │
-│  📱 PWA Ready    │     │  🐳 Docker       │     │                  │
-└─────────────────┘     └─────────────────┘     └─────────────────┘
+
+### Request flow
+
+```mermaid
+flowchart TD
+    Q["👤 User query"] --> L["🔍 Language detection"]
+    L --> C{"📋 Cache hit?"}
+    C -->|"yes — 0 tokens"| R["✅ Cached response"]
+    C -->|"no"| D["📄 Document retrieval"]
+    D --> P["✍️ Prompt construction"]
+    P --> G["🤖 Llama 3.3 70B generation"]
+    G --> S["💾 Cache + return"]
+    S --> O["👤 Response"]
 ```
 
-### 🔄 Request Flow
+### 3-tier token optimisation
 
-```
-👤 User Query
-    │
-    ▼
-🔍 Language Detection ──▶ 📋 Cache Check ──▶ ✅ Return Cached (0 tokens)
-    │ MISS
-    ▼
-📄 Document Retrieval ──▶ ✍️ Prompt Construction ──▶ 🤖 AI Generation
-    │
-    ▼
-💾 Cache & Return ──▶ 👤 Response
-```
-
-### ⚡ Token Optimization (3-Tier Caching)
-
-| Tier | Mechanism | Token Cost | Savings |
-|------|-----------|------------|---------|
+| Tier | Mechanism | Token cost | Savings |
+|---|---|---|---|
 | 🥇 | Demo response cache (pre-computed, 8 languages) | **Zero** | 100% |
-| 🥈 | Query result cache (TTL-based LRU, 1000 entries) | **Zero** | 100% |
-| 🥉 | Fresh RAG pipeline (embed + retrieve + generate) | **~45 tokens** | Baseline |
+| 🥈 | Query result cache (TTL-based LRU, 1,000 entries) | **Zero** | 100% |
+| 🥉 | Fresh RAG pipeline (embed → retrieve → generate) | ~45 tokens | Baseline |
 
-> 💡 **Result:** 70-80% reduction in API consumption vs naive RAG implementations
+> 💡 **Result:** 70–80% reduction in API consumption versus naive RAG — roughly **170 queries/day** inside the free-tier budget (5K embed / 10K generate tokens daily).
 
----
+<br/>
 
-## 🛠️ **Tech Stack**
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
-| Layer | Technology | Purpose |
-|-------|-----------|---------|
-| 🎨 **Frontend** | HTML5, CSS3, JavaScript (ES6+) | Zero-framework PWA |
-| 🗺️ **Mapping** | Leaflet.js + OpenStreetMap | Vendor geolocation |
-| 📊 **Charts** | Chart.js | Analytics visualization |
-| 🎤 **Voice** | Web Speech API | Multilingual voice input |
-| ⚡ **Backend** | Python 3.11 + FastAPI | REST API server |
-| ✅ **Validation** | Pydantic 2.x | Request/response schemas |
-| 💾 **Vector DB** | ChromaDB (HNSW cosine) | Document retrieval |
-| 🧠 **AI Generation** | Llama 3.3 70B Instruct | Text generation |
-| 📐 **AI Embeddings** | multilingual-e5-large | 384-dim multilingual vectors |
-| ☁️ **AI Platform** | IBM watsonx.ai (Sydney) | Cloud AI services |
-| 🌍 **Geocoding** | OpenStreetMap Nominatim | Location services |
-| 🌐 **Frontend Host** | Netlify | CDN + SSL |
-| ⚙️ **Backend Host** | Render | API server |
-| 🐳 **Container** | Docker | Deployment consistency |
-| 🔄 **CI/CD** | GitHub | Auto-deploy on push |
+## `$ knowledge-base`
 
----
+**24 curated documents across 6 categories:**
 
-## 📁 Project Structure
+| Category | Docs | Coverage |
+|---|---|---|
+| 🏛️ Government schemes | 6 | PM SVANidhi · MSME Udyam · Mudra · FSSAI · e-Shram · Digital India |
+| 💳 UPI setup | 4 | PhonePe · Paytm · Google Pay · BHIM step-by-step guides |
+| 🌐 Online listing | 5 | Google Business · Swiggy/Zomato · Meesho/GlowRoad · WhatsApp Business |
+| 🔍 Local SEO | 1 | Hyperlocal SEO strategy for Indian vendors |
+| 🤝 Customer engagement | 2 | Festival pricing · QR branding · loyalty programs |
+| 🏙️ City data | 6 | Pune · Mumbai · Chennai · Bangalore · Surat · Delhi |
 
-```
-street-vendor-digitalization-agent/
-├── 🐍 backend/
-│   ├── main.py              # FastAPI app + 27 API routes
-│   ├── models.py            # Pydantic request/response schemas
-│   ├── ibm_client.py        # IBM watsonx.ai SDK client
-│   ├── rag_pipeline.py      # RAG pipeline with 3-tier caching
-│   ├── rag_query_cache.py   # TTL-based LRU query cache
-│   ├── knowledge_base.py    # 24 structured domain documents
-│   ├── demo_responses.py    # Pre-computed responses (8 languages)
-│   ├── qr_generator.py      # QR code + business card generator
-│   ├── geocoder.py          # OpenStreetMap geocoding
-│   ├── vendor_store.py      # Vendor registry + JSON persistence
-│   ├── forecast.py          # Demand forecasting module
-│   ├── scheme_checker.py    # PM SVANidhi eligibility logic
-│   ├── monitoring.py        # Request logging middleware
-│   └── .env                 # IBM credentials (gitignored)
-├── 🎨 frontend/
-│   ├── index.html           # Landing page
-│   ├── agent.html           # AI chat + digital kit interface
-│   ├── dashboard.html       # Analytics dashboard
-│   ├── css/                 # Design system + responsive styles
-│   ├── js/
-│   │   ├── chat.js          # Chat interface logic
-│   │   ├── kit.js           # Digital kit generator
-│   │   ├── vendor-map.js    # Leaflet.js vendor map
-│   │   ├── dashboard.js     # Chart.js analytics
-│   │   ├── voice.js         # Web Speech API voice input
-│   │   ├── offline.js       # IndexedDB offline support
-│   │   ├── scheme-checker.js # Eligibility checker
-│   │   └── geo.js           # Geolocation helper
-│   ├── manifest.json        # PWA manifest
-│   └── service-worker.js    # Offline caching
-├── 🧪 tests/                # 62 unit tests (pytest)
-├── 📁 static/generated/     # QR code output directory
-├── 💾 vector_store/         # ChromaDB persistent storage
-├── 🐳 Dockerfile            # Python 3.11-slim container
-├── 🐳 docker-compose.yml    # One-command deployment
-├── ⚙️ render.yaml           # Render deployment config
-├── 🌐 netlify.toml          # Netlify deployment config
-├── 📋 requirements.txt      # Python dependencies
-└── 📖 README.md
-```
+### Languages supported
 
----
+| Language | Code | Script | Language | Code | Script |
+|---|---|---|---|---|---|
+| English | `en` | Latin | Telugu | `te` | Telugu |
+| हिन्दी Hindi | `hi` | Devanagari | ಕನ್ನಡ Kannada | `kn` | Kannada |
+| मराठी Marathi | `mr` | Devanagari | ગુજરાતી Gujarati | `gu` | Gujarati |
+| தமிழ் Tamil | `ta` | Tamil | বাংলা Bengali | `bn` | Bengali |
 
-## 🔌 API Endpoints
+<br/>
+
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
+
+## `$ api`
+
+**27 REST routes** on FastAPI. The core set:
 
 | Method | Endpoint | Description |
-|--------|----------|-------------|
-| 🟢 | `POST /api/query` | RAG-based multilingual Q&A |
-| 🟢 | `POST /api/generate-kit` | Digital kit with QR business card |
-| 🟢 | `POST /api/qr` | UPI QR code generation |
-| 🔵 | `GET /api/vendors` | List registered vendors |
-| 🟢 | `POST /api/vendors` | Register new vendor |
-| 🔵 | `GET /api/analytics` | Dashboard statistics |
-| 🔵 | `GET /api/forecast` | 7-day demand forecast |
-| 🟢 | `POST /api/scheme-check` | PM SVANidhi eligibility |
-| 🔵 | `GET /api/schemes` | Government schemes list |
-| 🔵 | `GET /api/geocode` | Location geocoding |
-| 🔵 | `GET /api/cities` | Supported cities |
-| 🔵 | `GET /api/recommendations` | Personalized recommendations |
-| 🔵 | `GET /api/health` | System health status |
-| 🔵 | `GET /api/monitoring/tokens` | Token usage statistics |
-| 🟢 | `POST /api/build-index` | Rebuild vector index |
+|---|---|---|
+| `POST` | `/api/query` | RAG-based multilingual Q&A |
+| `POST` | `/api/generate-kit` | Full digital kit with QR business card |
+| `POST` | `/api/qr` | UPI QR code generation |
+| `GET` | `/api/vendors` · `POST /api/vendors` | List / register vendors |
+| `GET` | `/api/analytics` | Dashboard statistics |
+| `GET` | `/api/forecast` | 7-day demand forecast |
+| `POST` | `/api/scheme-check` | PM SVANidhi eligibility |
+| `GET` | `/api/schemes` | Government schemes list |
+| `GET` | `/api/geocode` | OpenStreetMap Nominatim geocoding |
+| `GET` | `/api/cities` | Supported cities |
+| `GET` | `/api/recommendations` | Personalised recommendations |
+| `GET` | `/api/health` | System health status |
+| `GET` | `/api/monitoring/tokens` | Token usage statistics |
+| `POST` | `/api/build-index` | Rebuild the vector index (self-heals on dimension mismatch) |
 
-> 🟢 = POST | 🔵 = GET
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
-## 📚 Knowledge Base
+## `$ stack`
 
-**24 curated documents** across 6 categories:
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend | HTML5, CSS3, JavaScript (ES6+) | Zero-framework PWA — loads on 3G |
+| Mapping | Leaflet.js + OpenStreetMap | Vendor geolocation |
+| Charts | Chart.js | Analytics visualisation |
+| Voice | Web Speech API | Multilingual voice input |
+| Backend | Python 3.11 + FastAPI + Pydantic 2.x | REST API + validation |
+| Vector DB | ChromaDB (HNSW cosine) | Document retrieval |
+| Generation | Llama 3.3 70B Instruct (watsonx.ai) | Answers + kits |
+| Embeddings | multilingual-e5-large | 384-dim multilingual vectors |
+| Geocoding | OpenStreetMap Nominatim | Location services |
+| Offline | IndexedDB + service worker | PWA offline support |
+| Hosting | Netlify (frontend) · Render (backend) | Split deployment |
+| Container | Docker + docker-compose | Reproducible deployment |
 
-| Category | 📄 Docs | Coverage |
-|----------|---------|----------|
-| 🏛️ Government Schemes | 6 | PM SVANidhi, MSME Udyam, Mudra, FSSAI, e-Shram, Digital India |
-| 💳 UPI Setup | 4 | PhonePe, Paytm, Google Pay, BHIM step-by-step guides |
-| 🌐 Online Listing | 5 | Google Business, Swiggy/Zomato, Meesho/GlowRoad, WhatsApp Business |
-| 🔍 Local SEO | 1 | Hyperlocal SEO strategy for Indian vendors |
-| 🤝 Customer Engagement | 2 | Festival pricing, QR branding, loyalty programs |
-| 🏙️ City Data | 6 | Pune, Mumbai, Chennai, Bangalore, Surat, Delhi |
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,docker,git,github" height="40" alt="Python, FastAPI, HTML, CSS, JS, Docker, Git">
+</div>
 
----
+<br/>
 
-## 🗣️ Languages Supported
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
-| Language | Code | Script |
-|----------|------|--------|
-| 🇬🇧 English | `en` | Latin |
-| 🇮🇳 Hindi | `hi` | Devanagari |
-| 🇮🇳 Marathi | `mr` | Devanagari |
-| 🇮🇳 Tamil | `ta` | Tamil |
-| 🇮🇳 Telugu | `te` | Telugu |
-| 🇮🇳 Kannada | `kn` | Kannada |
-| 🇮🇳 Gujarati | `gu` | Gujarati |
-| 🇮🇳 Bengali | `bn` | Bengali |
-
----
-
-## 🚀 Quick Start
-
-### 📦 Local Development
+## `$ quickstart`
 
 ```bash
-# Clone the repository
 git clone https://github.com/Veeresh-Math/Street-Vendor-Digitalization-Agent.git
 cd Street-Vendor-Digitalization-Agent
 
-# Install dependencies
 pip install -r requirements.txt
+cp .env.example .env            # add IBM watsonx.ai credentials
 
-# Configure environment
-cp .env.example .env
-# Edit .env with your IBM watsonx.ai credentials
-
-# Run the application
 uvicorn backend.main:app --reload --port 8000
 ```
 
-### 🐳 Docker Deployment
+**Docker:**
 
 ```bash
 docker-compose up --build
 ```
 
-Open **https://streetvendordigitalizationagent.netlify.app** 🎉
+Then open `frontend/index.html` or run the bundled `run.bat` helper.
 
----
-
-## 🧪 Running Tests
+<details>
+<summary><b>Tests — 62 unit tests with pytest</b></summary>
 
 ```bash
 pytest tests/ -v
 ```
 
-✅ **62 unit tests** covering:
-- API endpoints
-- RAG pipeline
-- QR generation
-- Vendor management
-- Forecasting
-- Scheme checker
-- Geocoding
-- Monitoring
+Covers API endpoints, the RAG pipeline, QR generation, vendor management, forecasting, the scheme checker, geocoding, and monitoring.
 
----
+</details>
 
-## 🔒 Security
+<br/>
+
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
+
+## `$ security`
 
 | Feature | Implementation |
-|---------|---------------|
-| 🚦 Rate Limiting | 30 requests/minute per IP |
-| 🛡️ XSS Protection | HTML entity escaping on all inputs |
-| ✅ Input Sanitization | Pydantic validators + regex UPI validation |
+|---|---|
+| 🚦 Rate limiting | 30 requests / minute per IP |
+| 🛡️ XSS protection | HTML entity escaping on all inputs |
+| ✅ Input sanitisation | Pydantic validators + regex UPI validation |
 | 🔐 CORS | Controlled cross-origin access |
-| 📋 Security Headers | X-Frame-Options, X-Content-Type-Options, X-XSS-Protection |
+| 📋 Security headers | `X-Frame-Options`, `X-Content-Type-Options`, `X-XSS-Protection` |
+| 🔑 Secrets | Credentials only via environment variables — never committed |
 
----
+<br/>
 
-## 💰 Token Economics
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
+
+## `$ impact`
 
 | Metric | Value |
-|--------|-------|
-| 📊 Daily embed limit | 5,000 tokens |
-| 📊 Daily generation limit | 10,000 tokens |
-| 💵 Embed cost per query | ~15 tokens |
-| 💵 Generation cost per query | ~30 tokens |
-| 🔄 Index rebuild cost | ~2,400 tokens |
-| 📈 Queries per day | ~170 |
-
----
-
-## 📊 **Impact**
-
-<div align="center">
-
-| 🏷️ Metric | 📈 Value |
-|-----------|----------|
+|---|---|
 | 🏪 Street vendors in India | **5 Crore+** |
 | 🗣️ Languages supported | **8** |
 | 🏛️ Government schemes covered | **6** |
@@ -370,37 +319,56 @@ pytest tests/ -v
 | 📚 Knowledge documents | **24** |
 | 🔌 API endpoints | **27** |
 | 🧪 Unit tests | **62** |
+| 💰 Token savings | **70–80%** |
 
-</div>
+<br/>
 
----
+## `$ project-map`
 
-## 🏆 **Key Achievements**
+```
+Street-Vendor-Digitalization-Agent/
+├── backend/
+│   ├── main.py              # FastAPI app + 27 routes
+│   ├── models.py            # Pydantic schemas
+│   ├── ibm_client.py        # watsonx.ai SDK client
+│   ├── rag_pipeline.py      # RAG pipeline with 3-tier caching
+│   ├── rag_query_cache.py   # TTL LRU query cache
+│   ├── knowledge_base.py    # 24 curated domain documents
+│   ├── demo_responses.py    # Pre-computed answers (8 languages)
+│   ├── qr_generator.py      # QR codes + business cards
+│   ├── geocoder.py          # Nominatim geocoding
+│   ├── vendor_store.py      # Vendor registry + persistence
+│   ├── forecast.py          # Demand forecasting
+│   ├── scheme_checker.py    # PM SVANidhi eligibility logic
+│   └── monitoring.py        # Request logging + token stats
+├── frontend/
+│   ├── index.html           # Landing page
+│   ├── agent.html           # Chat + digital kit
+│   ├── dashboard.html       # Analytics
+│   ├── css/                 # Design system + responsive styles
+│   ├── js/                  # chat · kit · vendor-map · dashboard · voice · offline · scheme-checker · geo
+│   ├── manifest.json        # PWA manifest
+│   └── service-worker.js    # Offline caching
+├── tests/                   # 62 pytest unit tests
+├── static/generated/        # QR output (runtime)
+├── Dockerfile · docker-compose.yml
+├── render.yaml · netlify.toml
+├── requirements.txt
+└── README.md
+```
 
-- ✅ **70-80% token savings** through 3-tier caching strategy
-- ✅ **8 Indian languages** with native script support
-- ✅ **Zero-framework frontend** — loads on 3G connections
-- ✅ **Self-healing index** — auto-rebuilds on dimension mismatch
-- ✅ **Production-ready security** at prototype stage
-- ✅ **Split-deployment** optimizing cost across cloud platforms
+<br/>
 
----
-
-## 📄 License
-
-**AICTE-IBM SkillsBuild Internship 2026**
-
-[📊 Problem Statement (PPTX)](Problem_Statement_29.pptx)
-
----
+<img src="https://raw.githubusercontent.com/Veeresh-Math/Veeresh-Math/main/assets/divider.svg" width="100%" alt="">
 
 <div align="center">
 
-### 🙏 **Built with ❤️ for India's Street Vendors**
+### 🏆 Key Achievements
 
-**Powered by:** IBM watsonx.ai Llama 3.3 70B + multilingual-e5-large + ChromaDB RAG pipeline
+✅ **70–80% token savings** via 3-tier caching · ✅ **8 Indian languages** with native scripts · ✅ **Zero-framework frontend** · ✅ **Self-healing vector index** · ✅ **Production-grade security** · ✅ **Split cloud deployment**
 
-![Built with Python](https://img.shields.io/badge/Built%20with-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Powered by IBM](https://img.shields.io/badge/Powered%20by-IBM%20watsonx-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+<sub>Built for **AICTE-IBM SkillsBuild Internship 2026 — Problem Statement 29** · Powered by IBM watsonx.ai Llama 3.3 70B + multilingual-e5-large + ChromaDB</sub>
+
+<sub>Designed &amp; built by <strong>Veeresh Math</strong> · 2026 · Aurora Glass system</sub>
 
 </div>
